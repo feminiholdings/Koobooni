@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Allow: /llms.txt
+Disallow: /admin
+Disallow: /admin/
+
+Sitemap: https://koobooni.co.ke/sitemap.xml

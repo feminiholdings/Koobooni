@@ -1,0 +1,6 @@
+{
+  "name": "Koobooni - Professional Printing & Creative Studio",
+  "description": "Professional printing, photocopying, graphic design and creative production services in Nairobi at GHE Plaza, Jogoo Road.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
